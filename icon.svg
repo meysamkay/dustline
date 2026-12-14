@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Dustline</title>
+  <rect width="256" height="256" rx="56" fill="#ff832e"/>
+  <path fill="#0c1517" d="M34 180 78 76h40L74 180zm54 0 44-104h40l-44 104zm54 0 44-104h40l-44 104z"/>
+</svg>

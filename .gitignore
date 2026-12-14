@@ -1,0 +1,9 @@
+/build/
+/build-*/
+/Dustline
+/Dustline-debug
+/Dustline-Linux-*.tar.gz
+/screenshots/*.mp4
+*.ppm
+*.log
+.DS_Store
